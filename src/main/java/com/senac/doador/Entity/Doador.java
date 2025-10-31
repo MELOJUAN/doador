@@ -1,4 +1,4 @@
-package com.senac.doador.entity;
+package com.senac.doador.Entity;
 
 import jakarta.persistence.*;
 
